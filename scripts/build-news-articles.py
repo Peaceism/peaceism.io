@@ -15,7 +15,7 @@ ARTICLES = [
         "image": "/wp-content/uploads/2025/07/ai-generated-8671002_1280-150x150.jpg",
         "excerpt": "How PCSM and the WPD peace ecosystem connect decentralized technology with universal access to basic needs.",
         "paragraphs": [
-            "Peaceism connects real-world, value-generating initiatives to a global blockchain ecosystem. PCSM—the Peace Coin for Sustainable Mechanisms—is a BEP-20 token on BNB Smart Chain designed to reward contribution, transparency, and long-term sustainability.",
+            "Peaceism connects real-world, value-generating initiatives to a global blockchain ecosystem. Native PCSM (base denom pcsm, exponent 8) is the native coin of the WPD Layer 1 Cosmos/CometBFT blockchain (wpd-mainnet-1, non-EVM), separate from the BEP-20 PCSMCOINS token on BNB Smart Chain (no conversion ratio or 1:1 swap).",
             "At the center of that vision are seven niches that map to essential human needs: products and services, employment, healthcare, housing and sustainable communities, education, justice and equity, and safety and global resilience. The PCSM–WPD stack is meant to fund, coordinate, and measure progress across those areas with open, auditable rails.",
             "By pairing token incentives with peace-focused programs and community commitment allocations, the ecosystem aims to give every participant a fairer path to prosperity, dignity, and global participation—without relying on closed, extractive intermediaries.",
         ],
@@ -48,7 +48,7 @@ ARTICLES = [
         "excerpt": "An overview of WPD—the next-generation blockchain vision for a secure, stable, decentralized future.",
         "paragraphs": [
             "World Peace Development (WPD) is Peaceism’s next-generation blockchain vision: a Layer 1 proof-of-stake network built for secure settlement, stable operation, and decentralized participation.",
-            "While PCSM currently operates as a BEP-20 token on BNB Smart Chain, WPD represents the broader infrastructure roadmap—token deployment, analysis tooling, and multi-chain explorer ambitions under a peace-first mandate.",
+            "WPD mainnet (wpd-mainnet-1) runs on Cosmos SDK v0.53.9 and CometBFT v0.38.27 (non-EVM) with native denom pcsm (exponent 8; 100B genesis / 10Q max supply). The BEP-20 PCSMCOINS contract on BNB Smart Chain is a separate asset with no conversion ratio or 1:1 swap to native pcsm.",
             "Explore WPD Scan and related resources to follow how the chain is positioned to support transparent value flows for contributors, partners, and public-good programs.",
         ],
         "ctas": [
@@ -79,7 +79,7 @@ ARTICLES = [
         "image": "/wp-content/uploads/2025/07/hand-5815508_1280-150x150.jpg",
         "excerpt": "Why PCSM aims to be a practical gateway for competitive market access across the ecosystem.",
         "paragraphs": [
-            "PCSM is built to be useful, not ornamental: a liquid BEP-20 token that can move through trade, rewards, and program participation across the Peaceism ecosystem.",
+            "Native PCSM (denom pcsm, exponent 8) on WPD Layer 1 (wpd-mainnet-1) is built to be useful, not ornamental: powering staking, fees, governance, and program participation across the Peaceism ecosystem (separate from BEP-20 PCSMCOINS on BNB Smart Chain).",
             "Market access matters because contributors and holders need fair pricing, transparent liquidity, and clear paths to enter or exit positions without opaque intermediaries.",
             "Start from the PCSM Trade page for buy and swap flows, and review Tokenomics for supply, distribution, and the mechanisms that support long-term market health.",
         ],
@@ -125,11 +125,11 @@ ARTICLES = [
         "title": "Navigating the Crypto Multiverse: Choosing the Right Blockchain with PCSM",
         "date": "July 29, 2025",
         "image": "/wp-content/uploads/2025/07/blockchain-4297721_1280-150x150.jpg",
-        "excerpt": "How Peaceism thinks about chain choice—BSC today, WPD as the longer-term infrastructure path.",
+        "excerpt": "How Peaceism separates native PCSM (pcsm) on WPD Layer 1 (wpd-mainnet-1) from the separate BEP-20 PCSMCOINS asset on BSC.",
         "paragraphs": [
-            "The multichain world forces every project to choose where liquidity, security, and users already gather. PCSM launches and trades as a BEP-20 asset on BNB Smart Chain for reach and tooling maturity.",
-            "At the same time, Peaceism’s WPD roadmap describes a purpose-built Layer 1 for peace-aligned applications—so chain choice is both a present-tense market decision and a long-term infrastructure bet.",
-            "Use WPD Chain resources to follow the L1 path, and keep PCSM activity on official BSC endpoints until migrations or bridges are published by the project.",
+            "The multichain world forces every project to be explicit about which chain and asset users are interacting with. Native PCSM (base denom pcsm, exponent 8) is the native staking, fee, and governance coin on WPD Layer 1 (wpd-mainnet-1, Cosmos SDK / CometBFT, non-EVM).",
+            "BEP-20 PCSMCOINS (0x13bA6d98888EA22531478B416cc0Af499dC255Ae, 18 decimals on BNB Smart Chain) is a separate asset with no conversion ratio and no 1:1 swap to native pcsm.",
+            "Use WPD Chain resources and explorer.peaceism.io to inspect live wpd-mainnet-1 supply and validator state, and always verify chain ID and asset identifiers before transacting.",
         ],
         "ctas": [
             ("Explore WPD Chain", "/wpd-chain/"),
