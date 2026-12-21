@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<meta name='description' content='Access the PCSM Wallet interface and manage your tokens securely. If the app fails to load, open the wallet in a new tab.' />
+<meta name='description' content='Access the multi-chain EVM web wallet (supporting legacy BEP-20 PCSMCOINS on BSC). For native WPD Layer 1 pcsm (wpd-mainnet-1, Cosmos SDK / CometBFT), use Keplr or a Cosmos-compatible wallet.' />
 <meta name='robots' content='max-image-preview:large' />
 	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
 	<link rel='dns-prefetch' href='https://www.googletagmanager.com/' />
@@ -94,9 +94,9 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15
 					Loading the PCSM Wallet interface... Please wait.				</div>
 			</div>
 			<div class="fallback-content" id="fallbackContent">
-				<h1>PCSM Wallet</h1>
-				<p>The wallet page loads a secure web app. If the interface does not start automatically, open the wallet in a new tab.</p>
-				<p><a href="https://wallet.wpmix.net" class="btn btn-primary" target="_blank" rel="noopener">Open PCSM Wallet in a new tab</a></p>
+				<h1>Multi-Chain EVM Wallet (Legacy BEP-20 PCSMCOINS)</h1>
+				<p>This web wallet interface supports EVM / BSC assets including the separate legacy BEP-20 PCSMCOINS contract on BNB Smart Chain. Native WPD Layer 1 <code>pcsm</code> (<code>wpd-mainnet-1</code>, Cosmos SDK / CometBFT, non-EVM) is a separate asset and uses Keplr / Cosmos wallets — there is no 1:1 swap or conversion ratio between them.</p>
+				<p><a href="https://wallet.wpmix.net" class="btn btn-primary" target="_blank" rel="noopener">Open EVM Web Wallet in a new tab</a></p>
 				<p>If this page still shows loading, please refresh the browser or use a different browser with JavaScript enabled.</p>
 			</div>
 			<div class="mb-4 show-on-fail-ls d-none" id="onFailLocalStorageMessage">
@@ -274,12 +274,12 @@ window.widgetEvmLikeTokens = [
 				standard: 'bep20',
 				address: '0xc9647885D63f9AEcc01c2a924f640Ea959804a34',
 				decimals: 18,
-				fullName: 'PCSM',
+				fullName: 'PCSMCOINS (Legacy BEP-20 on BSC — separate from native WPD L1 pcsm)',
 				icon: '../wp-content/uploads/2025/09/542936468_794047262970989_1030578820139621229_n.jpg',
 				customExchangeRate: '',
 				iconBgColor: '',
-				howToDeposit: '',
-				howToWithdraw: '',
+				howToDeposit: 'Legacy BEP-20 PCSMCOINS on BNB Smart Chain only. Native WPD L1 pcsm (wpd-mainnet-1) is a separate Cosmos SDK asset — use Keplr / Cosmos wallets for native pcsm.',
+				howToWithdraw: 'Legacy BEP-20 PCSMCOINS on BNB Smart Chain only (no 1:1 swap to native WPD L1 pcsm).',
 				order: '0',
 			},
 {
@@ -447,8 +447,8 @@ window.widgetERC20Comisions = {
 
 window.SO_FaqBeforeTabs = [
     {
-        "title": "PCSM Wallet",
-        "content": "Insert Text here .. . . ."
+        "title": "Native WPD L1 pcsm vs. Legacy BEP-20 PCSMCOINS",
+        "content": "This EVM web wallet supports BNB Smart Chain (BEP-20) assets including the separate legacy BEP-20 PCSMCOINS contract. Native PCSM (base denom pcsm, exponent 8) lives on the WPD Layer 1 Cosmos SDK / CometBFT blockchain (chain ID: wpd-mainnet-1, non-EVM) and uses Keplr or Cosmos-compatible wallets. There is no 1:1 swap or conversion ratio between BEP-20 PCSMCOINS and native WPD L1 pcsm."
     }
 ];
 
@@ -458,7 +458,7 @@ window.SO_MenuItemsBefore = [];
 
 window.SO_MenuItemsAfter = [];
 
-window.bannersOnMainPage = [["Try BTC\/USDT AtomicSwap exchange","Try BTC\/USDT AtomicSwap exchange","Try BNB\/PCSM exchange","1f2d48","\/exchange\/PCSM",""],["Buy bitcoin using VISA\/MC","Buy bitcoin using VISA\/MC","Store Crypto","2aa2d6","/wallet\/","/wp-content\/plugins\/multi-currency-wallet\/assets\/images\/banner-mastercard-visa.png"]];
+window.bannersOnMainPage = [["Try BTC\/USDT AtomicSwap exchange","Try BTC\/USDT AtomicSwap exchange","Try BNB\/PCSMCOINS (BEP-20) exchange","1f2d48","\/exchange\/PCSM",""],["Buy bitcoin using VISA\/MC","Buy bitcoin using VISA\/MC","Store Crypto","2aa2d6","/wallet\/","/wp-content\/plugins\/multi-currency-wallet\/assets\/images\/banner-mastercard-visa.png"]];
 </script>
 <script src="../wp-content/plugins/multi-currency-wallet/vendors/swap/vendor.js" id="mcwallet-vendor-js"></script>
 <script src="../wp-content/plugins/multi-currency-wallet/vendors/swap/app.js" id="mcwallet-app-js"></script>
